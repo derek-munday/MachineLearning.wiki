@@ -1,4 +1,4 @@
-Here are some great resources for getting started with machine learning
+Here are some great resources for getting started working with the contributors to this repository.
 
 ### Contributing
 [Keeping Github Pages up to date with master](https://github.com/KirstieJane/STEMMRoleModels/wiki/Keeping-gh-pages-up-to-date-with-master)  
